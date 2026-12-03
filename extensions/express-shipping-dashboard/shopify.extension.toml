@@ -1,0 +1,11 @@
+api_version = "2026-10"
+
+[[extensions]]
+name = "Express Shipping"
+handle = "express-shipping-dashboard"
+uid = "eee1d3c8-b6ca-62f3-0062-bda8ec89d9e353b267b4"
+type = "ui_extension"
+
+[[extensions.targeting]]
+module = "./src/Home.jsx"
+target = "admin.app.home.render"

@@ -1,0 +1,19 @@
+api_version = "2026-10"
+
+[[extensions]]
+name = "Express Shipping"
+handle = "express-shipping"
+uid = "2d0f4b31-d920-70e3-128e-e004ccafb0e4cfdc91c7"
+type = "ui_extension"
+
+[[extensions.targeting]]
+module = "./src/Checkout.jsx"
+target = "purchase.checkout.block.render"
+
+  [[extensions.targeting.metafields]]
+  namespace = "$app:express-shipping"
+  key = "config"
+
+  [[extensions.targeting.metafields]]
+  namespace = "$app:express-shipping"
+  key = "remove_on_express"
